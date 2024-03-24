@@ -6,7 +6,6 @@
 /out-tsc
 /bazel-out
 
-.env
 .env.docker
 
 # Node
@@ -25,7 +24,6 @@ yarn-error.log
 *.sublime-workspace
 
 # Visual Studio Code
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -54,3 +52,4 @@ cypress/videos/*
 .angular
 .eslintcache
 .nx
+config.bat
