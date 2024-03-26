@@ -16,7 +16,7 @@
     "mobile:ios": "nx run mobile-mzima-client:cap:ios",
     "mobile:android": "nx run mobile-mzima-client:cap:android",
     "mobile:lint": "nx lint mobile-mzima-client --cache --cacheStrategy content --cacheLocation .eslintcache",
-    "run:android": "nx run mobile-mzima-client:cap:run-android",
+    "run:android": "node init && nx run mobile-mzima-client:cap:run-android",
     "postinstall": "ngcc --properties es2020 browser module main",
     "prepare": "husky install",
     "nx": "nx"
